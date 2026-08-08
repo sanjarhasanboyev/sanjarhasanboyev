@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">Software Engineer<br><br>Java • Spring Boot • PostgreSQL • Docker • Linux<br><br>Still learning. Still building.<br><br>Learning every day, building better software.</p>
+<p data-importer="text" align="left">Software Engineer<br><br>Java • Spring Boot<br><br>Still learning. Still building.<br><br>Learning every day, building better software.</p>
 
 ###
 
